@@ -1,0 +1,427 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Korku Yok Cengiz</title>
+<meta name="claude:search" content="Kurgusal bir Discord sunucusunun 'sövüş generali' Korku Yok Cengiz için hazırlanmış mizahi anma sitesi. Uzun bir destan hikayesi, askerlerin listesi, son gecenin sohbet kayıtları ve kaçan bir bağış butonu içerir. Koyu, kızıl ve altın tonlarında, anıt mezar havasında bir sayfa. Parodi, meme sitesi, anıt sayfa olarak da aranabilir.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: tek sütunlu anıt. Üstte devasa isim, ortada uzun destan, arada sohbet kaydı ve asker listesi, sonda kaçan bağış butonu. */
+:root {
+  --bg: #0c0909;
+  --bg-2: #151010;
+  --ink: #ece3d3;
+  --ink-dim: #a89c8a;
+  --ember: #d6341f;
+  --ember-deep: #7a1a10;
+  --gold: #c9a45c;
+  --line: #2a1d1b;
+  --f-display: 'Anton', 'Impact', 'Arial Narrow', sans-serif;
+  --f-body: 'Newsreader', 'Georgia', 'Times New Roman', serif;
+  --f-mono: 'JetBrains Mono', ui-monospace, 'Courier New', monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--f-body);
+  font-size: 1.2rem;
+  line-height: 1.75;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.wrap { max-width: 44rem; margin: 0 auto; min-width: 0; }
+.wide { max-width: 64rem; margin: 0 auto; min-width: 0; }
+
+/* HERO */
+.hero {
+  margin-left: calc(-1 * max(16px, env(safe-area-inset-left, 0px)));
+  margin-right: calc(-1 * max(16px, env(safe-area-inset-right, 0px)));
+  margin-top: calc(-1 * env(safe-area-inset-top, 0px));
+  padding: calc(env(safe-area-inset-top, 0px) + 3.5rem) max(16px, env(safe-area-inset-left, 0px)) 4rem;
+  background:
+    radial-gradient(60rem 28rem at 50% 110%, rgba(214,52,31,.35), transparent 70%),
+    linear-gradient(180deg, #0c0909 0%, #140c0b 100%);
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+.hero .wide { display: flex; flex-direction: column; gap: 1.5rem; }
+.kicker {
+  font-family: var(--f-mono);
+  font-size: .78rem;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+h1 {
+  font-family: var(--f-display);
+  font-weight: 400;
+  text-transform: uppercase;
+  margin: 0;
+  line-height: .88;
+  letter-spacing: .01em;
+  font-size: clamp(4.2rem, 17vw, 12.5rem);
+  text-wrap: balance;
+}
+h1 .l1 { display: block; color: var(--ink); }
+h1 .l2 { display: block; color: var(--ember); text-shadow: 0 0 40px rgba(214,52,31,.45); }
+.rank {
+  display: flex; flex-wrap: wrap; gap: .5rem 1.5rem;
+  font-family: var(--f-mono); font-size: .85rem; color: var(--ink-dim);
+}
+.rank b { color: var(--ink); font-weight: 600; }
+.epitaph {
+  max-width: 34rem;
+  font-style: italic;
+  font-size: 1.35rem;
+  color: var(--ink);
+  border-left: 3px solid var(--ember);
+  padding-left: 1rem;
+  margin: .5rem 0 0;
+}
+
+/* SECTIONS */
+section { padding-block: 4rem; }
+.chap {
+  font-family: var(--f-mono);
+  font-size: .78rem;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--ember);
+  margin: 0 0 .5rem;
+}
+h2 {
+  font-family: var(--f-display);
+  font-weight: 400;
+  text-transform: uppercase;
+  font-size: clamp(2.2rem, 7vw, 3.6rem);
+  line-height: 1;
+  margin: 0 0 1.75rem;
+  text-wrap: balance;
+}
+p { margin: 0 0 1.35rem; }
+.wrap > p:first-of-type::first-letter {
+  font-family: var(--f-display);
+  float: left;
+  font-size: 4.4rem;
+  line-height: .8;
+  padding: .3rem .6rem 0 0;
+  color: var(--gold);
+}
+.hr { height: 1px; background: var(--line); border: 0; margin: 0; }
+blockquote {
+  margin: 2rem 0;
+  padding: 1rem 1.25rem;
+  background: var(--bg-2);
+  border-left: 3px solid var(--gold);
+  font-style: italic;
+  color: var(--ink);
+}
+em.kutsal { color: var(--gold); font-style: normal; }
+
+/* SOLDIERS */
+.roster {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.roster li { background: var(--bg-2); padding: 1.25rem; min-width: 0; }
+.roster .rn { font-family: var(--f-display); font-size: 1.5rem; text-transform: uppercase; letter-spacing: .02em; line-height: 1.1; }
+.roster .rt { font-family: var(--f-mono); font-size: .72rem; letter-spacing: .15em; text-transform: uppercase; color: var(--gold); margin: .35rem 0 .6rem; }
+.roster .rd { font-size: 1rem; line-height: 1.5; color: var(--ink-dim); margin: 0; }
+.roster .dua { display: block; margin-top: .6rem; font-style: italic; color: var(--ink); font-size: .95rem; }
+
+/* LOG */
+.log {
+  font-family: var(--f-mono);
+  font-size: .88rem;
+  line-height: 1.6;
+  background: #070505;
+  border: 1px solid var(--line);
+  padding: 1.25rem;
+  overflow-x: auto;
+}
+.log .row { display: flex; gap: .75rem; white-space: nowrap; }
+.log .t { color: #6d5f55; flex: none; }
+.log .u { flex: none; font-weight: 600; }
+.log .m { color: var(--ink); }
+.log .sys { color: var(--ember); }
+.log .u.c { color: var(--ember); }
+.log .u.s { color: #7aa2d6; }
+.log .u.b { color: var(--gold); }
+.log .u.g { color: #8ab27a; }
+.logcap { font-family: var(--f-mono); font-size: .75rem; color: var(--ink-dim); margin: .75rem 0 0; }
+
+/* DONATE */
+.donate { text-align: left; min-height: 28rem; }
+.donate p.small { font-size: 1rem; color: var(--ink-dim); max-width: 32rem; }
+.donate-stage { position: relative; height: 9rem; display: flex; align-items: center; }
+#donate {
+  font-family: var(--f-display);
+  font-size: 1.6rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--ember);
+  border: 0;
+  padding: 1.1rem 2.4rem;
+  min-width: 15rem;
+  cursor: pointer;
+  box-shadow: 0 0 0 1px var(--ember-deep), 0 10px 40px rgba(214,52,31,.35);
+  transition: background .15s;
+  touch-action: manipulation;
+}
+#donate:hover, #donate:focus-visible { background: #f0472f; }
+#donate:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+#veil {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: #fff;
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: max(16px, env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) max(16px, env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 1.4s ease, visibility 0s linear 1.4s;
+}
+#veil.on { opacity: 1; visibility: visible; transition: opacity 1.4s ease; }
+#veil .txt {
+  font-family: var(--f-mono);
+  font-weight: 400;
+  font-size: clamp(1.4rem, 6vw, 3rem);
+  letter-spacing: .02em;
+  color: #000;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+#veil .txt a { color: #000; text-decoration: none; }
+#veil .caret {
+  display: inline-block;
+  width: .08em;
+  height: 1em;
+  background: #000;
+  margin-left: .08em;
+  vertical-align: -.12em;
+  animation: blink 1s steps(1) infinite;
+}
+@keyframes blink { 50% { opacity: 0; } }
+
+footer {
+  border-top: 1px solid var(--line);
+  padding-block: 2.5rem calc(3rem + env(safe-area-inset-bottom, 0px));
+  font-family: var(--f-mono);
+  font-size: .78rem;
+  color: var(--ink-dim);
+  line-height: 1.6;
+}
+footer .big { font-family: var(--f-display); font-size: 1.6rem; letter-spacing: .06em; color: var(--ink); text-transform: uppercase; display: block; margin-bottom: .5rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  #donate { transition: none; }
+}
+</style>
+
+<header class="hero">
+  <div class="wide">
+    <div class="kicker">Anıt Sayfa · Sövüş Cephesi · Sonsuza Dek Çevrimiçi</div>
+    <h1><span class="l1">Korku Yok</span><span class="l2">Cengiz</span></h1>
+    <div class="rank">
+      <span><b>Rütbe:</b> Sövüş Generali</span>
+      <span><b>Sunucu:</b> Korku Yok Karargahı</span>
+      <span><b>Son görülme:</b> sonsuza dek</span>
+    </div>
+    <p class="epitaph">Sesi kesildi, ama mikrofonu hâlâ açık sanıyoruz.</p>
+  </div>
+</header>
+
+<main>
+<section>
+  <div class="wrap">
+    <p class="chap">Bölüm I</p>
+    <h2>Karargahın Kuruluşu</h2>
+    <p>Her büyük destan bir sunucu ile başlar. Cengiz'in destanı da, adı bile konmamış, üç kişilik bir ses kanalında başladı. Kanalda kimse konuşmuyordu; çünkü o güne kadar bu karargahta kimse ilk cümleyi kurmaya cesaret edememişti. Cengiz mikrofona yaklaştı, derin bir nefes aldı ve tarihe geçecek o sözü söyledi: <em class="kutsal">"Korku yok."</em></p>
+    <p>Hepsi bu kadardı. İki kelime. Ama o iki kelimenin ağırlığı, sunucudaki bütün botları susturdu, moderatörleri titretti ve ismi hiç anılmayan eski bir general'in rolünü kendiliğinden listenin en altına indirdi. Sunucunun adı o geceden sonra <em class="kutsal">Korku Yok Karargahı</em> oldu ve bir daha kimse değiştirmeye cesaret edemedi.</p>
+    <p>Cengiz'in doktrini üç maddeydi ve karargahın sohbet kanalının başına sabitlenmişti. Birincisi: önce sen yazma, ama yazdığında sonuncu sen ol. İkincisi: bir cümle iki kez söylenmez, çünkü ilk seferinde duyan zaten duymuştur. Üçüncüsü ise en kısa ve en ağır olanıydı: korku yok.</p>
+    <blockquote>"Klavyem benim kılıcım, ping'im benim zırhım, sabahın dördünde açık kalan ses kanalı benim vatanım."<br>— Korku Yok Cengiz, ilk genel seferberlik konuşması</blockquote>
+  </div>
+</section>
+<hr class="hr">
+
+<section>
+  <div class="wrap">
+    <p class="chap">Bölüm II</p>
+    <h2>Yedi Gece, Üç Sunucu</h2>
+    <p>Tarih bu seferi "Yedi Gece Savaşı" olarak kaydetti. Rakip sunucu, kendi aralarında "Demir Kalem Birliği" diyen kalabalık bir ekipti ve karargaha açıkça meydan okumuştu. Cengiz meydan okumayı, ekmeğini yerken okudu. Çiğnemeyi bile bırakmadı. Sadece telefonu bıraktı, kulaklığını taktı ve ses kanalına girdi.</p>
+    <p>Birinci gecede Demir Kalem'in en gür sesli komutanını üç cümleyle sustururken, kanaldaki herkes yazı yazmayı bıraktı. İkinci gecede rakip sunucunun moderatörleri, kendi kanallarını kilitlemek zorunda kaldı. Üçüncü gece yalnızca sessizlik vardı; çünkü karşı taraf yazacak bir şey bulamamıştı. Dördüncü gecenin sabahında Demir Kalem'in sunucu ikonu, kimsenin açıklayamadığı bir sebeple kendiliğinden değişti. Beşinci ve altıncı geceler yalnızca ağıtlarla geçti. Yedinci gece Cengiz tek bir mesaj attı ve savaş bitti: <em class="kutsal">"Eve gidin."</em></p>
+    <p>O günden sonra üç sunucuda birden, Cengiz'in adı bir ses kanalına girdiğinde konuşanlar kendiliğinden susar oldu. Bazıları buna saygı derdi, bazıları korku. Cengiz ise ikisini de reddederdi, çünkü ona göre karşılığı tek bir kelimeydi ve o kelime zaten üstünde yazılıydı.</p>
+  </div>
+</section>
+<hr class="hr">
+
+<section>
+  <div class="wide">
+    <div class="wrap" style="margin-bottom:2rem">
+      <p class="chap">Bölüm III</p>
+      <h2>Askerleri</h2>
+      <p style="margin:0">Bir general yalnız başına kazanmaz. Cengiz'in safındaki yüzlerce isimsiz neferin arasından, karargahın hafızasına en derin kazınan altı mücahit burada anılıyor. Hepsinin ruhu şad, ping'leri düşük olsun.</p>
+    </div>
+    <ul class="roster">
+      <li>
+        <div class="rn">Rahmetli Mücahit Kemal</div>
+        <div class="rt">Bayraktar · Ön Saf</div>
+        <p class="rd">Ses kanalının ilk gönüllüsü. Her savaşa ilk giren, ilk geceyi ayakta bitiren oydu. Mikrofon hassasiyetini hiç kısmadı.</p>
+        <span class="dua">Mekânı cennet, kablosu sağlam olsun.</span>
+      </li>
+      <li>
+        <div class="rn">Şehit Mücahit Tuncay</div>
+        <div class="rt">Lag Tuncay · Cephe Gerisi</div>
+        <p class="rd">İnternet bağlantısı yüzünden hiçbir cümlesi vaktinde ulaşmazdı, ama ulaştığında herkes bir saat güler, ertesi gün tekrar anlatırdı.</p>
+        <span class="dua">Bağlantısı koptu, gönlü bağlı kaldı.</span>
+      </li>
+      <li>
+        <div class="rn">Mücahit Bora</div>
+        <div class="rt">Sessiz Bora · Pusu Birliği</div>
+        <p class="rd">Üç ay boyunca tek kelime etmedi. Dördüncü ayın ilk günü yazdığı tek cümle, rakip sunucunun bütün seferini bitirdi.</p>
+        <span class="dua">Az konuştu, çok yaktı.</span>
+      </li>
+      <li>
+        <div class="rn">Rahmetli Mücahit Selim</div>
+        <div class="rt">Moderatör Selim · Düzen Kolu</div>
+        <p class="rd">Kimseyi atmadı, kimseyi banlamadı. Sadece "dikkat et" dedi ve herkes dikkat etti. Bunun nasıl olduğunu hâlâ kimse bilmiyor.</p>
+        <span class="dua">Yetkisi bitti, saygısı bitmedi.</span>
+      </li>
+      <li>
+        <div class="rn">Mücahit Orhun</div>
+        <div class="rt">Gece Nöbetçisi · Sabah 4 Vardiyası</div>
+        <p class="rd">Herkes uyurken kanalı koruyan tek asker. Sabahın dördünde sesi yoksa, kanalın bir şeyi eksikmiş gibi hissettiğini söylerdi herkes.</p>
+        <span class="dua">Nöbeti hiç bitmedi.</span>
+      </li>
+      <li>
+        <div class="rn">Şehit Mücahit Hakan</div>
+        <div class="rt">Sancaktar · Son Savunma</div>
+        <p class="rd">Son gecede ses kanalında Cengiz'in yanında kalan tek asker. Hainliği ilk fark eden oydu, ama ses kanalının kapısı o zaman kilitlenmişti bile.</p>
+        <span class="dua">Sancağı düşmedi, sunucudan düştü.</span>
+      </li>
+    </ul>
+  </div>
+</section>
+<hr class="hr">
+
+<section>
+  <div class="wrap">
+    <p class="chap">Bölüm IV</p>
+    <h2>Haince Son</h2>
+    <p>Zafer, kutlanmak için fazla kıymetliydi, ama karargah yine de kutladı. Yedi Gece Savaşı'nın ardından, sunucuda "Zafer Salonu" adı verilen ses kanalı açıldı ve o gece Cengiz ilk kez, yıllardır giymediği general rolünü yeniden etkinleştirdi. Salon doluydu. Yüzlerce mikrofon, yüzlerce nefes, yüzlerce "Korku yok" sesi aynı anda yükseldi ve kanalın ses göstergesi, ilk kez kırmızıya boyandı.</p>
+    <p>Ama kutlamanın ortasında, kimsenin fark etmediği bir şey olmuştu. Cengiz'in en güvendiği yardımcı, kendi adını bile bu hikâyede anmaya değmeyecek o kişi, haftalar önce sunucunun rol yetkilerini sessizce kendi hesabına kopyalamıştı. Kimse şüphelenmemişti, çünkü Cengiz kimseye şüphelenmeyi öğretmemişti. Onun doktrininde korku yoktu; şüphe de, maalesef, korkunun akrabasıydı.</p>
+    <p>Gecenin ilerleyen saatinde, Cengiz konuşmasının en ağır cümlesine gelmişti. Salon susmuş, herkes nefesini tutmuştu. Tam o anda yardımcının hesabı kanala tek bir komut gönderdi. Önce Cengiz'in mikrofonu bir anda susturuldu. Sonra general rolü silindi. Sonra, salondaki en sadık askerlerin rolleri, tek tek, hiç acele etmeden, kaldırıldı. Her rol silindiğinde ekranda bir "eksi bir" bildirimi çıktı ve herkes bunu, çaresizlikle izledi.</p>
+    <p>Cengiz, mikrofon kapalı olduğu hâlde, konuşmaya devam etti. Sesi kimseye ulaşmıyordu, ama dudaklarının "korku yok" dediğini, ekranın öbür tarafında yalnız o bilirdi. Yardımcı, kanalın son yetkilisi olarak son komutu verdi. Sunucunun ses bağlantısı kesildi ve Zafer Salonu, bir anda, karanlık bir "bağlantı koptu" ekranına dönüştü.</p>
+    <blockquote>Cengiz'den geriye yalnızca, sunucunun hata günlüğüne düşen tek bir satır kaldı: "Kullanıcı ayrıldı." Kimse, onun gerçekten ayrıldığına inanmadı.</blockquote>
+    <p>Hain, o gece sunucunun sahibi olarak ilan edildi. Ama üç gün sonra kimsenin onu ciddiye almadığını anladı; çünkü ses kanalında, her gece sabahın dördünde, mikrofonu kapalı hâlde hâlâ bir gösterge yanıyordu. Hiç kimse o gösterge hakkında konuşmadı. Hiç kimse onu kapatmaya da cesaret etmedi.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wide">
+    <div class="wrap" style="margin-bottom:1.5rem">
+      <p class="chap">Ek · Son Gecenin Kaydı</p>
+      <h2>Kanal Günlüğü</h2>
+    </div>
+    <div class="log" role="log" aria-label="Zafer Salonu son gece kanal günlüğü">
+      <div class="row"><span class="t">23:41</span><span class="u c">Cengiz</span><span class="m">arkadaşlar bu gece zafer gecesi, korku yok</span></div>
+      <div class="row"><span class="t">23:41</span><span class="u g">Kemal</span><span class="m">korku yok general!</span></div>
+      <div class="row"><span class="t">23:42</span><span class="u s">Tuncay</span><span class="m">korku y.. lag girdi bir saniye</span></div>
+      <div class="row"><span class="t">23:47</span><span class="u b">Hakan</span><span class="m">general rolü neden gri gözüküyor bende?</span></div>
+      <div class="row"><span class="t">23:48</span><span class="u c">Cengiz</span><span class="m">saçmalama, bende de</span></div>
+      <div class="row"><span class="t">23:48</span><span class="sys">&#9888; Cengiz mikrofonu susturuldu.</span></div>
+      <div class="row"><span class="t">23:49</span><span class="sys">&#9888; "Sövüş Generali" rolü silindi.</span></div>
+      <div class="row"><span class="t">23:49</span><span class="u b">Hakan</span><span class="m">GENERAL BİR ŞEY OLDU</span></div>
+      <div class="row"><span class="t">23:50</span><span class="sys">&#9888; 41 kullanıcının rolü kaldırıldı.</span></div>
+      <div class="row"><span class="t">23:51</span><span class="u g">Kemal</span><span class="m">bu hamle içeriden, bu içeriden bir hamle</span></div>
+      <div class="row"><span class="t">23:52</span><span class="sys">&#9888; Zafer Salonu bağlantısı sonlandırıldı.</span></div>
+      <div class="row"><span class="t">23:52</span><span class="sys">&#9888; Cengiz kanaldan ayrıldı.</span></div>
+    </div>
+    <p class="logcap">Kayıt, sunucu arşivinden kurtarılmıştır. Cengiz'in susturulduktan sonra yazdığı son mesaj hiç gönderilmemiştir.</p>
+  </div>
+</section>
+<hr class="hr">
+
+<section>
+  <div class="wrap">
+    <p class="chap">Bölüm V</p>
+    <h2>Geriye Kalan</h2>
+    <p>Bugün Korku Yok Karargahı hâlâ ayakta. Hain, sunucunun adını değiştirmek istedi; ama değiştirdiği gün, herkes sunucuyu terk etti ve ad kendiliğinden eski haline döndü. Kimse nasıl olduğunu bilmiyor. Sadece, ses kanalının açıklama kısmına bir yazı eklenmiş: <em class="kutsal">"Korku yok."</em> Düzenleyen kişi olarak, boş bir isim görünüyor.</p>
+    <p>Askerler dağıldı, ama her biri bir kanalın köşesinde, kendi küçük karargahını kurdu. Kemal bayrak taşımaya devam ediyor, Bora tek cümle yazmak için üç ay bekliyor, Orhun hâlâ sabah dördünde kanalda. Ve her ikilide bir kişi, mikrofonunu açtığında, kimseye hesap vermeden, yalnızca iki kelime söylüyor.</p>
+    <p>Cengiz'in doktrini bu yüzden yaşıyor. Çünkü korkusuz olmak, kazanmak demek değildir. Korkusuz olmak, mikrofonun kapatıldığı bir anda bile, ekranın öbür tarafında sesini duyuracağına inanmaktır.</p>
+  </div>
+</section>
+<hr class="hr">
+
+<section class="donate">
+  <div class="wrap">
+    <p class="chap">Son Bölüm</p>
+    <h2>Cengiz'e Destek Ol</h2>
+    <p class="small">General için bağış kampanyası açıldı. Aşağıdaki butona basarak yardımda bulunabilirsiniz. Cengiz'in hatırası için ses kanalı bakım fonuna katkı sağlayacaksınız.</p>
+    <div class="donate-stage">
+      <button id="donate" type="button" aria-live="polite">Bağış Yap</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="big" style="margin:0">Korku Yok Cengiz</span>
+  </div>
+</footer>
+
+<div id="veil" aria-hidden="true"><div class="txt"><span id="typed"></span><span class="caret"></span></div></div>
+
+<script>
+(function () {
+  var btn = document.getElementById('donate');
+  var veil = document.getElementById('veil');
+  var typed = document.getElementById('typed');
+  var label = 'Bağış Yap';
+  var hoverLabel = 'SMA Cengiz';
+  var text = 'discord.gg/zaf';
+  var started = false;
+
+  btn.addEventListener('mouseenter', function () { btn.textContent = hoverLabel; });
+  btn.addEventListener('mouseleave', function () { btn.textContent = label; });
+  btn.addEventListener('focus', function () { btn.textContent = hoverLabel; });
+  btn.addEventListener('blur', function () { btn.textContent = label; });
+
+  function start() {
+    if (started) return;
+    started = true;
+    document.documentElement.style.overflow = 'hidden';
+    document.body.style.overflow = 'hidden';
+    veil.setAttribute('aria-hidden', 'false');
+    veil.classList.add('on');
+    var i = 0;
+    setTimeout(function tick() {
+      i += 1;
+      typed.textContent = text.slice(0, i);
+      if (i < text.length) {
+        setTimeout(tick, 260);
+      } else {
+        typed.innerHTML = '<a href="https://discord.com/invite/zaf" target="_blank" rel="noopener">' + text + '</a>';
+      }
+    }, 1500);
+  }
+
+  btn.addEventListener('click', start);
+})();
+</script>
+
+</body></html>
